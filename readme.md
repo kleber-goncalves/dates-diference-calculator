@@ -71,7 +71,7 @@ Este projeto está licenciado sob a licença MIT. Veja o arquivo [LICENSE](./LIC
 
 ## Autor
 
-Thiago Lima
+Kleber Gonçalves
 
 ## Agradecimentos
 
